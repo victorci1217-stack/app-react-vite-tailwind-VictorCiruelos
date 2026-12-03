@@ -11,17 +11,17 @@ paleta{
 --text-900: hsl(0, 0%, 10%);
 --text-950: hsl(0, 0%, 5%);
 
---background-50: hsl(22, 85%, 95%);
---background-100: hsl(20, 84%, 90%);
---background-200: hsl(20, 86%, 80%);
---background-300: hsl(20, 86%, 70%);
---background-400: hsl(20, 86%, 60%);
---background-500: hsl(20, 86%, 50%);
---background-600: hsl(20, 86%, 40%);
---background-700: hsl(20, 86%, 30%);
---background-800: hsl(20, 86%, 20%);
---background-900: hsl(20, 84%, 10%);
---background-950: hsl(19, 85%, 5%);
+--background-50: hsl(20, 92%, 95%);
+--background-100: hsl(20, 92%, 90%);
+--background-200: hsl(20, 94%, 80%);
+--background-300: hsl(20, 93%, 70%);
+--background-400: hsl(20, 94%, 60%);
+--background-500: hsl(20, 94%, 50%);
+--background-600: hsl(20, 94%, 40%);
+--background-700: hsl(20, 93%, 30%);
+--background-800: hsl(20, 94%, 20%);
+--background-900: hsl(20, 92%, 10%);
+--background-950: hsl(20, 92%, 5%);
 
 --primary-50: hsl(235, 100%, 95%);
 --primary-100: hsl(236, 100%, 90%);
