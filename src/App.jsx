@@ -1,7 +1,12 @@
+import { Children } from "react"
+import MiBoton from "./ui/MiBoton"
+
 function App () {
   return (
-    <div className="bg-blue-500 text-white">
-    <h1>HOLA MUNDO DESDE REACT</h1>
+    <div className="App">
+      <h1 className='font-bold text-xl m-2'>MI APLICACION</h1>
+      <MiBoton variant='error' size='xl'></MiBoton>
+      <MiBoton variant='warning' size='s'></MiBoton>
     </div>
   )
 }
