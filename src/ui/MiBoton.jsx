@@ -17,11 +17,14 @@ const tallas = {
     xl: "text-xl px-6 py-3.5",
 };
 
-function MiBoton( {children = "Boton JSX", variant = "primary"} ){
+function MiBoton( {children = "Boton JSX", variant = "primary", size = "xl", onClick} ){
 
     return (
-        <button type="button" className="btn btn-primary">Primary
-        {Children}
+        <button
+            type="button"
+            onClick={onClick}
+            className={`w-fit cursor-pointer border bg-white font-medium leading-5 rounded-card ${variantes[variant]} ${tallas[size]}`}>
+            {children}
         </button>
         
     );

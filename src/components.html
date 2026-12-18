@@ -138,9 +138,8 @@
       @keyframes toast-out {
         to { opacity: 0; transform: translateX(120%); visibility: hidden; }
       }
-        } 
 
-    /* FIN DEL THEME */ 
+    } /* FIN DEL THEME */ 
 
     /* FUENTES DE TEXTO */
 
@@ -156,29 +155,9 @@
       font-style: normal;
       font-weight: 400;
       src: url('./fonts/Roboto-Regular.ttf') format('truetype');
-    }
+    } 
 
-    /* ESTILO DE POR DEFECTO */ 
-
-    @layer base {
-      h1, h2, h3 { font-family: var(--font-heading); }
-    }
-
-    @layer components {
-      .btn {@apply cursor-pointer rounded-model px-4 py-2.5 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2;}
-      .btn-primary {@apply bg-primary-600 text-white hover:bg-primary-700 focus-visible:outline-primary-600;}
-      .btn-secondary {@apply bg-secondary-100 text-secondary-900 hover:bg-secondary-200 focus-visible:outline-secondary-600;}
-      .btn-quiet {@apply bg-transparent text-quiet-600 hover:bg-quiet-50 focus-visible:outline-quiet-600;}
-      .btn-success {@apply bg-success-700 text-white hover:bg-success-800 focus-visible:outline-success-700;}
-      .btn-warning {@apply bg-warning-400 text-body-900 hover:bg-warning-500 focus-visible:outline-warning-600;}
-      .btn-error {@apply bg-error-600 text-white hover:bg-error-700 focus-visible:outline-error-600;}
-
-      .toast {@apply flex items-start gap-3 rounded-card border-l-4 p-4 text-sm shadow-card animate-toast-out has-[input:checked]:hidden;}
-      .toast-close {@apply ml-auto cursor-pointer rounded px-1 text-lg leading-none opacity-60 hover:opacity-100 has-[:focus-visible]:outline-2;}
-
-      .section-title {@apply mb-4 text-2xl text-body-900;}
-      .input {@apply mt-1 w-full rounded-card border border-body-200 bg-white px-3 py-2 focus:border-primary-500 focus:outline-2 focus:outline-primary-200;}
-    }
+    
     </style>
 </head>
 
@@ -242,17 +221,15 @@
 
     <!-- PARTE DE LOS BOTONES -->
 
-    <section>
-      <h2 class="section-title">Botones</h2>
-      <div class="flex flex-wrap gap-3">
-        <button type="button" class="btn btn-primary">Primary</button>
-        <button type="button" class="btn btn-secondary">Secondary</button>
-        <button type="button" class="btn btn-quiet">Quiet</button>
-        <button type="button" class="btn btn-success">Success</button>
-        <button type="button" class="btn btn-warning">Warning</button>
-        <button type="button" class="btn btn-error">Error</button>
-      </div>
-    </section>
+    <h1>Botones</h1>
+            <div class="flex flex-wrap gap-3">
+                <button type="button" class="text-primary-600 bg-white border border-primary-600 hover:bg-primary-600 hover:text-white focus:ring-4 focus:ring-primary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Primary</button>
+                <button type="button" class="text-secondary-500 bg-white border border-secondary-500 hover:bg-secondary-500 hover:text-white focus:ring-4 focus:ring-secondary-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Secondary</button>
+                <button type="button" class="text-success-600 bg-white border border-success-600 hover:bg-success-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Success</button>
+                <button type="button" class="text-error-600 bg-white border border-error-600 hover:bg-error-600 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Error</button>
+                <button type="button" class="text-warning-500 bg-white border border-warning-500 hover:bg-warning-500 hover:text-white focus:ring-4 focus:ring-body-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+                <button type="button" class="text-background-700 bg-white border border-background-500 hover:bg-background-600 hover:text-white focus:ring-4 focus:ring-background-200 font-medium leading-5 rounded-card text-sm px-4 py-2.5 focus:outline-none">Info</button>
+            </div>
 
     <div class="grid items-start gap-8 md:grid-cols-2">
 
